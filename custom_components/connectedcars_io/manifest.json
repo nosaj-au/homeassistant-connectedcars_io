@@ -1,6 +1,6 @@
 {
   "domain": "connectedcars_io",
-  "name": "Connectedcars.io (Min Volkswagen)",
+  "name": "Connectedcars.io/GoConnect (AU)",
   "categories": ["vehicles_transport.cars_evs"],
   "codeowners": [
     "@jnxxx"
@@ -8,11 +8,11 @@
   "config_flow": true,
   "connectivity": ["cloud"],
   "dependencies": ["http"],
-  "documentation": "https://github.com/jnxxx/homeassistant-connectedcars_io/",
+  "documentation": "https://github.com/nosaj-au/homeassistant-connectedcars_io/",
   "homekit": {},
   "integration_type": "hub",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/jnxxx/homeassistant-connectedcars_io/issues",
+  "issue_tracker": "https://github.com/nosaj-au/homeassistant-connectedcars_io/issues",
   "requirements": [],
   "ssdp": [],
   "version": "1.2.5",
