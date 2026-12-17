@@ -3,20 +3,21 @@
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/custom-components/hacs)
 
-The `Connectedcars.io/GoConnect (AU)` component is a Home Assistant custom component for showing car information for Volkswagens equipped with the hardware to send data to mobile apps made by ConnectedCars, e.g. "Min Volkswagen" in Europe and GoConnect in Australia. 
+This repo was forked from: https://github.com/jnxxx/homeassistant-connectedcars_io and adds support for other regions.
+
+The `Connectedcars.io/GoConnect (AU)` component is a Home Assistant custom component for showing car information for Volkswagens equipped with the hardware to send data to mobile apps made by ConnectedCars, e.g. "Min Volkswagen" in Europe and "GoConnect" in Australia.
 Min Skoda, Min Seat and Mit Audi all use the same backend and should work as well, although still not tested.
 
 ## Installation
 ---
 ### Manual Installation
-  1. Copy  `connectedcars_io`  folder into your custom_components folder in your hass configuration directory.
+  1. Copy  `connectedcars_io`  folder into your homeassistant/custom_components folder in your homeassistant configuration directory.
   2. Restart Home Assistant.
 
-### Installation with HACS (Home Assistant Community Store)
-  1. Ensure that [HACS](https://hacs.xyz/) is installed.
-  2. In HACS / Integrations / Kebab menu / Custom repositories, add the url the this repository.
-  3. Search for and install the `Connectedcars.io/GoConnect (AU)` integration.
-  4. Restart Home Assistant.
+### Installation with Marketplace
+  1. In Settings / Marketplace / Add From Link, add the URL to this repository.
+  2. Search for and install the `Connectedcars.io/GoConnect (AU)` integration.
+  3. Restart Home Assistant.
 
 
 ## Configuration
