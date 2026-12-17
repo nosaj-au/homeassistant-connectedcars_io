@@ -1,9 +1,9 @@
 
-# Connectedcars.io (Min Volkswagen)
+# Connectedcars.io/GoConnect (AU)
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/custom-components/hacs)
 
-The `Connectedcars.io (Min Volkswagen)` component is a Home Assistant custom component for showing car information for Danish Volkswagens equipped with the hardware to send data to the mobile app "Min Volkswagen". 
+The `Connectedcars.io/GoConnect (AU)` component is a Home Assistant custom component for showing car information for Volkswagens equipped with the hardware to send data to mobile apps made by ConnectedCars, e.g. "Min Volkswagen" in Europe and GoConnect in Australia. 
 Min Skoda, Min Seat and Mit Audi all use the same backend and should work as well, although still not tested.
 
 ## Installation
@@ -15,7 +15,7 @@ Min Skoda, Min Seat and Mit Audi all use the same backend and should work as wel
 ### Installation with HACS (Home Assistant Community Store)
   1. Ensure that [HACS](https://hacs.xyz/) is installed.
   2. In HACS / Integrations / Kebab menu / Custom repositories, add the url the this repository.
-  3. Search for and install the `Connectedcars.io (Min Volkswagen)` integration.
+  3. Search for and install the `Connectedcars.io/GoConnect (AU)` integration.
   4. Restart Home Assistant.
 
 
@@ -23,7 +23,7 @@ Min Skoda, Min Seat and Mit Audi all use the same backend and should work as wel
 
 It is configurable through config flow, meaning it will popup a dialog after adding the integration.
   1. Head to Configuration --> Integrations
-  2. Add new and search for `Connectedcars.io (Min Volkswagen)` 
+  2. Add new and search for `Connectedcars.io/GoConnect (AU)` 
   3. Enter credentials and namespace.
 
 #### Currently known namespaces
@@ -31,6 +31,7 @@ It is configurable through config flow, meaning it will popup a dialog after add
  - minskoda
  - minseat
  - mitaudi
+ - vwaustralia:app
 
 #### Regions (outside Denmark)
 Connected Cars runs separate regional instances. Pick the region in the setup dialog:
